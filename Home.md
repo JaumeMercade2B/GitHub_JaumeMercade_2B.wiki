@@ -66,5 +66,14 @@ han fet videojocs de *South Park*, un musical molt xulo sobre els mormons i una 
 ![](https://bookofmormonbroadway.com/images/responsive/mobile/title-treatment-alt-nosp.png)
 
 
+### Top 3 sèries de la història de la tele
 
-   
+- Monty Phyton Flying Circus
+
+- South Park
+
+- Embrujada, cosas de brujas
+
+[Pàgina Oficial](https://www.southparkstudios.com/)
+
+
