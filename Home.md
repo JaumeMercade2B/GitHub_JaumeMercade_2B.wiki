@@ -12,4 +12,4 @@ _***South Park***_ és una sèrie creada per dos pringats que estudiaven qui sap
 
 ### Sinopsis
 
-Els personatges són 4 nens viuen en un poble petitet de Colorado i fan coses de nens, com per exempleanar a l'escola o matar els pares d'un nen de 6é de primaria peruquè t'ha venut pèl púbic fen-lo passar per pèl de barba. N'hi ha un que mor molt, però es el ~~puto amo~~ de vegades.
+Els [personatges](Personatges) són 4 nens viuen en un poble petitet de Colorado i fan coses de nens, com per exempleanar a l'escola o matar els pares d'un nen de 6é de primaria peruquè t'ha venut pèl púbic fen-lo passar per pèl de barba. N'hi ha un que mor molt, però es el ~~puto amo~~ de vegades.
