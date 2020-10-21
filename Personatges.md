@@ -50,3 +50,5 @@ La bèstia. De vegades una mica imbècil, però la bèstia. Mor molt.
 
 
 ![](https://2.bp.blogspot.com/-FgmivXLBb3k/UGCqq1XSaHI/AAAAAAAAADE/aAdCSReIMn8/s1600/Mechastreisand2.JPG)
+
+Tornar a la pàgina [South Park](Home)
