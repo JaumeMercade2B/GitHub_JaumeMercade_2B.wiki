@@ -40,7 +40,7 @@ L'altra veu de la raó, es va fer cienciòleg, però li deixarem estar. El seu p
 
 ### Kenny McCormick
 
-La bèstia. de vegades una mica imbècil, però la bèstia. Mor molt.
+La bèstia. De vegades una mica imbècil, però la bèstia. Mor molt.
 
 ***
 
