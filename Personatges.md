@@ -50,7 +50,3 @@ La bèstia. De vegades una mica imbècil, però la bèstia. Mor molt.
 
 
 ![](https://2.bp.blogspot.com/-FgmivXLBb3k/UGCqq1XSaHI/AAAAAAAAADE/aAdCSReIMn8/s1600/Mechastreisand2.JPG)
-
-No se li veu la cara gairebé mai. Només a la peli. Clicka la imatge per tenir un spoiler al respecte.
-
-[Kenny]: Spoiler "Kenny"
